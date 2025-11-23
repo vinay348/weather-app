@@ -1,0 +1,80 @@
+.weather-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+.weather-card {
+  width: 350px;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  border-radius: 25px;
+  padding: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-8px);
+}
+
+.weather-header h2 {
+  font-size: 26px;
+  margin: 0;
+}
+
+.weather-header p {
+  font-size: 14px;
+  margin: 3px 0;
+  opacity: 0.8;
+}
+
+.time {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.weather-main {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.weather-main img {
+  width: 90px;
+}
+
+.weather-main h1 {
+  font-size: 55px;
+  margin: 10px 0;
+}
+
+.condition {
+  font-size: 18px;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+.weather-stats {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.stat {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 10px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.stat span {
+  font-size: 14px;
+  display: block;
+  opacity: 0.9;
+}
+
+.stat strong {
+  font-size: 16px;
+}
